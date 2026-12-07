@@ -5,9 +5,12 @@
 	"scripts": {
 		"build": "vite build",
 		"dev": "vite",
-		"preview": "vite preview"
+		"preview": "vite preview",
+		"check": "prettier --check site",
+		"format": "prettier --write site"
 	},
 	"devDependencies": {
+		"prettier": "3.10.2",
 		"vite": "8.4.1"
 	}
 }
