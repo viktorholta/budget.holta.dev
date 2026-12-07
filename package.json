@@ -1,4 +1,7 @@
 {
+	"engines": {
+		"node": "26"
+	},
 	"scripts": {
 		"build": "vite build",
 		"dev": "vite",
